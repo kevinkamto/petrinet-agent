@@ -1,0 +1,26 @@
+{
+  "name": "petri-net-agent",
+  "version": "1.0.0",
+  "description": "A deterministic, observable, stage-gated AI agent architecture using Colored Petri Nets",
+  "author": "Kevin Kamto",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "npx ts-node src/main.ts",
+    "test": "npx ts-node src/main.ts",
+    "test:arch": "npx ts-node src/test-architecture.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.4",
+    "@langchain/ollama": "^1.0.3",
+    "@langchain/openai": "^1.2.0",
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "duck-duck-scrape": "^2.2.7",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
